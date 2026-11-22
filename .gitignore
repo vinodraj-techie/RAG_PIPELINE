@@ -1,0 +1,36 @@
+# Virtual environment
+.venv/
+venv/
+
+# Environment variables and API secrets
+.env
+.env.*
+!.env.example
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Generated extracted files
+documents/extracted/
+
+# Vector database storage
+storage/chroma_db/
+
+# Logs
+*.log
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+htmlcov/
