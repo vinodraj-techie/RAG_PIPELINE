@@ -15,7 +15,7 @@ load_dotenv(PROJECT_ROOT / ".env")
 
 # 3. LLM configuration
 LLM_API_KEY = os.getenv("LLM_API_KEY")
-LLM_MODEL = os.getenv("LLM_MODEL")
+LLM_MODEL = os.getenv("LLM_MODEL", "gemini-4-hydrogen")
 
 
 # 4. Document directories
